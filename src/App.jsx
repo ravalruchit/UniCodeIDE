@@ -61,9 +61,8 @@ import { ExamSessionPage } from './pages/exams/ExamSessionPage';
 import LabManagementPage from './pages/admin/LabManagementPage';
 import LabAuditPage from './pages/admin/LabAuditPage';
 
-// Student LMS & Certification Pages
+// Student LMS & Grades Pages
 import StudentGradesPage from './pages/student/StudentGradesPage';
-import StudentCertificatesPage from './pages/student/StudentCertificatesPage';
 
 // Shared User Profile
 import UserProfilePage from './pages/profile/UserProfilePage';
@@ -570,14 +569,6 @@ function App() {
                 element={
                   <ProtectedRoute allowedRoles={[ROLES.STUDENT]}>
                     <StudentGradesPage />
-                  </ProtectedRoute>
-                }
-              />
-              <Route
-                path="student/certificates"
-                element={
-                  <ProtectedRoute allowedRoles={[ROLES.STUDENT]}>
-                    <StudentCertificatesPage />
                   </ProtectedRoute>
                 }
               />
